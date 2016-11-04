@@ -29,7 +29,7 @@ Put an input elm with a data-autocomplete-source attribute in your document
 
 Somewhere on the page add a script block with the function you called in data-autocomplete-source
 
-`function userSources(request, response) { response = []; } // Do an ajax call or something in here`
+`function userSources(request, response) { response = []; } // Do an ajax call or something`
 
 ## Masking
 
