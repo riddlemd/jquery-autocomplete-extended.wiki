@@ -1,4 +1,5 @@
-Autocomplete Extended has all the basic features of jQuery UI's autocomplete widget (See http://api.jqueryui.com/autocomplete/ for API on that)
+Autocomplete Extended extends the basic jQuery UI Autocomplete Widget (See http://api.jqueryui.com/autocomplete/ for API) 
+and all functionality listed for that widget should be usable.
 
 ## Data Attribute auto parsing
 
