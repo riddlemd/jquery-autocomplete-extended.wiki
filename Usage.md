@@ -4,6 +4,20 @@ Autocomplete Extended has all the basic features of jQuery UI's autocomplete wid
 
 Autocomplete Extended can read the data attributes of elements and use them as it's callback functions.
 
+All jquery autocomplete callbacks/events are supported:
+* change = data-autocomplete-change
+* close = data-autocomplete-close
+* create = data-autocomplete-create
+* focus = data-autocomplete-focus
+* open = data-autocomplete-open
+* response = data-autocomplete-response
+* search = data-autocomplete-search
+* select = data-autocomplete-select
+
+as well as defining the source via data-autocomplete-source.
+
+Example:
+
 Put this in a script block in your footer or in your document loaded function
 
 `$(document).find('input[data-autocomplete-source]').autocompleteExtended();`
